@@ -1,0 +1,45 @@
+@import "@fontsource-variable/roboto";
+
+/* 1. Global Reset & Box Sizing */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Document & Body Defaults */
+html {
+    /* Smooth scrolling for anchor links */
+    scroll-behavior: smooth;
+}
+
+body {
+    /* Ensures consistent rendering on Mac/Windows */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    /* Prevents default browser spacing */
+    min-height: 100vh;
+    line-height: 1.5;
+    background-color: #605B51;
+}
+
+/* 3. Form & Input Resets  */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 4. Media Resets */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
